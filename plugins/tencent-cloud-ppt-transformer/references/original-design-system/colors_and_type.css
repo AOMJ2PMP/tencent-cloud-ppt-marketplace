@@ -1,0 +1,360 @@
+/* Tencent Cloud Design System — Color & Type Tokens
+   ----------------------------------------------------
+   Drop this file into any HTML page and use the variables below.
+   Subset of the system that's used across slides, UI kits and preview cards.
+*/
+
+/* ---------- Web fonts ---------- */
+/* TencentSans — official brand face (provided by user) */
+@font-face {
+  font-family: "TencentSans";
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  src: url("fonts/TencentSans-W3.ttf") format("truetype");
+}
+@font-face {
+  font-family: "TencentSans";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("fonts/TencentSans-W3.ttf") format("truetype");
+}
+@font-face {
+  font-family: "TencentSans";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("fonts/TencentSans-W7.ttf") format("truetype");
+}
+@font-face {
+  font-family: "TencentSans";
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("fonts/TencentSans-W7.ttf") format("truetype");
+}
+@font-face {
+  font-family: "TencentSans";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("fonts/TencentSans-W7.ttf") format("truetype");
+}
+/* CJK fallback — Noto Sans SC for full character coverage */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700;900&display=swap');
+/* Mono — for code snippets */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  /* ---------- BRAND COLORS ---------- */
+  --tc-blue:        #006EFF; /* Tencent Cloud signature */
+  --tc-blue-600:    #0052CC;
+  --tc-blue-500:    #006EFF;
+  --tc-blue-400:    #2E8AFF;
+  --tc-blue-300:    #66ACFF;
+  --tc-blue-200:    #B3D5FF;
+  --tc-blue-100:    #E6F0FF;
+  --tc-blue-50:     #F2F7FF;
+
+  --tc-cyan:        #00A4FF;
+  --tc-cyan-bright: #14C9FF;
+  --tc-cyan-light:  #5AC8FA;
+
+  --tc-navy:        #0A1B3C; /* hero / section divider */
+  --tc-navy-900:    #00102E;
+  --tc-navy-800:    #00164D;
+  --tc-navy-700:    #0E2454;
+  --tc-navy-600:    #1B3168;
+
+  /* Accent (warm — use sparingly for #1 / award call-outs) */
+  --tc-accent-orange: #FF6E40;
+  --tc-accent-amber:  #FFB300;
+
+  /* ---------- NEUTRAL RAMP ---------- */
+  --tc-white:   #FFFFFF;
+  --tc-gray-50:  #F8F9FB;
+  --tc-gray-100: #F5F7FA;
+  --tc-gray-200: #E5E8EE;
+  --tc-gray-300: #C9CED6;
+  --tc-gray-400: #9CA4B0;
+  --tc-gray-500: #6B7480;
+  --tc-gray-600: #4F5969;
+  --tc-gray-700: #323848;
+  --tc-gray-800: #1F2433;
+  --tc-gray-900: #181F2D;
+  --tc-black:    #0B0F18;
+
+  /* ---------- SEMANTIC FOREGROUND / BACKGROUND ---------- */
+  --tc-fg-1: var(--tc-gray-900);  /* primary text */
+  --tc-fg-2: var(--tc-gray-600);  /* secondary text */
+  --tc-fg-3: var(--tc-gray-400);  /* tertiary / captions */
+  --tc-fg-on-dark-1: #FFFFFF;
+  --tc-fg-on-dark-2: rgba(255,255,255,0.72);
+  --tc-fg-on-dark-3: rgba(255,255,255,0.48);
+
+  --tc-bg-1: #FFFFFF;
+  --tc-bg-2: var(--tc-gray-50);
+  --tc-bg-3: var(--tc-gray-100);
+  --tc-bg-dark-1: var(--tc-navy);
+  --tc-bg-dark-2: var(--tc-navy-900);
+
+  --tc-border-1: var(--tc-gray-200);
+  --tc-border-2: var(--tc-gray-300);
+  --tc-border-on-dark: rgba(255,255,255,0.10);
+
+  /* ---------- SEMANTIC STATUS ---------- */
+  --tc-success: #00B578;
+  --tc-warning: #FFB300;
+  --tc-danger:  #F53F3F;
+  --tc-info:    var(--tc-blue);
+
+  /* ---------- SIGNATURE GRADIENTS ---------- */
+  --tc-gradient-primary:  linear-gradient(135deg, #006EFF 0%, #00A4FF 100%);
+  --tc-gradient-bright:   linear-gradient(135deg, #006EFF 0%, #14C9FF 100%);
+  --tc-gradient-hero:     radial-gradient(circle at 30% 20%, #1B3168 0%, #0A1B3C 45%, #00102E 100%);
+  --tc-gradient-section:  linear-gradient(180deg, #0A1B3C 0%, #00164D 100%);
+  --tc-gradient-text:     linear-gradient(135deg, #006EFF 0%, #14C9FF 100%);
+  --tc-gradient-accent-warm: linear-gradient(135deg, #FF6E40 0%, #FFB300 100%);
+
+  /* ---------- SHADOWS ---------- */
+  --tc-shadow-xs: 0 1px 2px rgba(10, 27, 60, 0.05);
+  --tc-shadow-sm: 0 2px 6px rgba(10, 27, 60, 0.06);
+  --tc-shadow-md: 0 4px 16px rgba(10, 27, 60, 0.08);
+  --tc-shadow-lg: 0 12px 32px rgba(10, 27, 60, 0.12);
+  --tc-shadow-xl: 0 24px 56px rgba(10, 27, 60, 0.18);
+  --tc-shadow-blue: 0 4px 12px rgba(0, 110, 255, 0.25);
+  --tc-shadow-blue-hover: 0 6px 20px rgba(0, 110, 255, 0.35);
+  --tc-shadow-on-dark: 0 8px 32px rgba(0, 0, 0, 0.35);
+
+  /* ---------- RADII ---------- */
+  --tc-radius-0: 0;
+  --tc-radius-1: 2px;
+  --tc-radius-2: 4px;
+  --tc-radius-3: 6px;   /* buttons */
+  --tc-radius-4: 8px;
+  --tc-radius-5: 12px;  /* cards (default) */
+  --tc-radius-6: 16px;
+  --tc-radius-7: 24px;  /* hero panels */
+  --tc-radius-pill: 999px;
+
+  /* ---------- SPACING (8px base) ---------- */
+  --tc-space-0: 0;
+  --tc-space-1: 4px;
+  --tc-space-2: 8px;
+  --tc-space-3: 12px;
+  --tc-space-4: 16px;
+  --tc-space-5: 24px;
+  --tc-space-6: 32px;
+  --tc-space-7: 48px;
+  --tc-space-8: 64px;
+  --tc-space-9: 80px;
+  --tc-space-10: 120px;
+
+  /* ---------- TYPE FAMILIES ---------- */
+  --tc-font-cjk: "TencentSans", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Hiragino Sans GB", sans-serif;
+  --tc-font-latin: "TencentSans", "Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --tc-font-display: "TencentSans", "PingFang SC", "Noto Sans SC", "Helvetica Neue", sans-serif;
+  --tc-font-body:    "TencentSans", "PingFang SC", "Noto Sans SC", "Helvetica Neue", sans-serif;
+  --tc-font-mono:    "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace;
+  --tc-font-num:     "TencentSans", "Helvetica Neue", "Inter", sans-serif;
+
+  /* ---------- TYPE SCALE (slide-scale: 1920×1080) ---------- */
+  --tc-text-display: 88px;  /* hero stat numbers */
+  --tc-text-h1: 64px;       /* section divider title */
+  --tc-text-h2: 48px;       /* slide title */
+  --tc-text-h3: 36px;
+  --tc-text-h4: 28px;
+  --tc-text-h5: 22px;
+  --tc-text-body-lg: 20px;
+  --tc-text-body: 18px;
+  --tc-text-body-sm: 16px;
+  --tc-text-caption: 14px;
+  --tc-text-micro: 12px;
+
+  /* ---------- LINE HEIGHTS ---------- */
+  --tc-lh-tight: 1.15;
+  --tc-lh-snug:  1.3;
+  --tc-lh-normal: 1.5;
+  --tc-lh-loose: 1.7;
+
+  /* ---------- LETTER SPACING ---------- */
+  --tc-tracking-tight: -0.01em;
+  --tc-tracking-normal: 0;
+  --tc-tracking-latin: 0.01em;
+  --tc-tracking-caps: 0.06em;
+
+  /* ---------- LAYOUT ---------- */
+  --tc-slide-w: 1920px;
+  --tc-slide-h: 1080px;
+  --tc-slide-margin-x: 80px;
+  --tc-slide-margin-y: 72px;
+  --tc-grid-cols: 12;
+  --tc-grid-gutter: 24px;
+
+  /* ---------- MOTION ---------- */
+  --tc-ease-out:    cubic-bezier(0.22, 1, 0.36, 1);
+  --tc-ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --tc-ease-in:     cubic-bezier(0.55, 0, 1, 0.45);
+  --tc-dur-fast: 150ms;
+  --tc-dur-base: 250ms;
+  --tc-dur-slow: 350ms;
+}
+
+/* ---------- SEMANTIC ELEMENT STYLES ---------- */
+.tc {
+  font-family: var(--tc-font-body);
+  color: var(--tc-fg-1);
+  font-size: var(--tc-text-body);
+  line-height: var(--tc-lh-normal);
+  -webkit-font-smoothing: antialiased;
+}
+
+.tc-h1, .tc h1 {
+  font-family: var(--tc-font-display);
+  font-size: var(--tc-text-h1);
+  line-height: var(--tc-lh-tight);
+  font-weight: 700;
+  letter-spacing: var(--tc-tracking-tight);
+  color: var(--tc-fg-1);
+  margin: 0;
+}
+.tc-h2, .tc h2 {
+  font-family: var(--tc-font-display);
+  font-size: var(--tc-text-h2);
+  line-height: var(--tc-lh-tight);
+  font-weight: 700;
+  color: var(--tc-fg-1);
+  margin: 0;
+}
+.tc-h3, .tc h3 {
+  font-family: var(--tc-font-display);
+  font-size: var(--tc-text-h3);
+  line-height: var(--tc-lh-snug);
+  font-weight: 600;
+  color: var(--tc-fg-1);
+  margin: 0;
+}
+.tc-h4, .tc h4 {
+  font-family: var(--tc-font-display);
+  font-size: var(--tc-text-h4);
+  line-height: var(--tc-lh-snug);
+  font-weight: 600;
+  color: var(--tc-fg-1);
+  margin: 0;
+}
+.tc-h5, .tc h5 {
+  font-size: var(--tc-text-h5);
+  line-height: var(--tc-lh-snug);
+  font-weight: 600;
+  color: var(--tc-fg-1);
+  margin: 0;
+}
+.tc-body, .tc p {
+  font-size: var(--tc-text-body);
+  line-height: var(--tc-lh-normal);
+  color: var(--tc-fg-2);
+  margin: 0;
+}
+.tc-caption {
+  font-size: var(--tc-text-caption);
+  line-height: var(--tc-lh-normal);
+  color: var(--tc-fg-3);
+}
+.tc-micro {
+  font-size: var(--tc-text-micro);
+  line-height: var(--tc-lh-normal);
+  color: var(--tc-fg-3);
+  letter-spacing: var(--tc-tracking-caps);
+  text-transform: uppercase;
+}
+.tc-eyebrow {
+  font-size: var(--tc-text-caption);
+  font-weight: 500;
+  letter-spacing: var(--tc-tracking-caps);
+  text-transform: uppercase;
+  color: var(--tc-blue);
+}
+.tc-stat {
+  font-family: var(--tc-font-num);
+  font-size: var(--tc-text-display);
+  line-height: 1;
+  font-weight: 700;
+  background: var(--tc-gradient-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  letter-spacing: -0.02em;
+}
+.tc-mono, .tc code {
+  font-family: var(--tc-font-mono);
+  font-size: 0.95em;
+}
+
+/* Reusable bits */
+.tc-accent-bar {
+  display: inline-block;
+  width: 48px;
+  height: 4px;
+  background: var(--tc-gradient-primary);
+  border-radius: 2px;
+}
+.tc-card {
+  background: var(--tc-bg-1);
+  border: 1px solid var(--tc-border-1);
+  border-radius: var(--tc-radius-5);
+  box-shadow: var(--tc-shadow-md);
+}
+.tc-card-on-dark {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--tc-border-on-dark);
+  border-radius: var(--tc-radius-5);
+  backdrop-filter: blur(8px);
+  color: var(--tc-fg-on-dark-1);
+}
+.tc-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: var(--tc-radius-pill);
+  background: var(--tc-blue-100);
+  color: var(--tc-blue-600);
+  font-size: var(--tc-text-caption);
+  font-weight: 500;
+}
+.tc-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: 0;
+  border-radius: var(--tc-radius-3);
+  background: var(--tc-gradient-primary);
+  color: #fff;
+  font-family: var(--tc-font-body);
+  font-size: var(--tc-text-body);
+  font-weight: 500;
+  box-shadow: var(--tc-shadow-blue);
+  cursor: pointer;
+  transition: filter var(--tc-dur-fast) var(--tc-ease-out),
+              box-shadow var(--tc-dur-fast) var(--tc-ease-out);
+}
+.tc-btn-primary:hover { filter: brightness(1.08); box-shadow: var(--tc-shadow-blue-hover); }
+.tc-btn-primary:active { filter: brightness(0.94); box-shadow: var(--tc-shadow-xs); }
+
+.tc-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: 1px solid var(--tc-border-2);
+  border-radius: var(--tc-radius-3);
+  background: transparent;
+  color: var(--tc-fg-1);
+  font-family: var(--tc-font-body);
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color var(--tc-dur-fast) var(--tc-ease-out), color var(--tc-dur-fast) var(--tc-ease-out);
+}
+.tc-btn-ghost:hover { border-color: var(--tc-blue); color: var(--tc-blue); }

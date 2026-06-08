@@ -1,0 +1,33 @@
+{
+  "name": "tencent-cloud-ppt-transformer",
+  "version": "0.1.0",
+  "description": "Transform screenshots into editable English Tencent Cloud VI PowerPoint slides.",
+  "author": {
+    "name": "Tencent AR Local Workflow"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Tencent Cloud PPT Transformer",
+    "shortDescription": "Turn screenshots into Tencent Cloud VI slides",
+    "longDescription": "A one-stop Codex workflow for converting Chinese or English screenshots into editable English PowerPoint slides that follow the Tencent Cloud strategic deck design system.",
+    "developerName": "Tencent AR Local Workflow",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "defaultPrompt": [
+      "Append this screenshot as a Tencent Cloud VI slide.",
+      "Create a new Tencent Cloud deck from this screenshot.",
+      "Convert this Chinese slide screenshot into English PPT."
+    ],
+    "brandColor": "#006EFF",
+    "screenshots": [
+      "./assets/reference-slides/architecture.png",
+      "./assets/reference-slides/capability-matrix.png",
+      "./assets/reference-slides/customer-story.png"
+    ]
+  }
+}

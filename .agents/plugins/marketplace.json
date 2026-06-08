@@ -1,0 +1,20 @@
+{
+  "name": "tencent-cloud-ppt",
+  "interface": {
+    "displayName": "Tencent Cloud PPT"
+  },
+  "plugins": [
+    {
+      "name": "tencent-cloud-ppt-transformer",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tencent-cloud-ppt-transformer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
